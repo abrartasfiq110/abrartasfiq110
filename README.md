@@ -1,6 +1,6 @@
 # Hi, I'm Abrar 👋
 
-I'm a civil engineer from Bangladesh — officially, that's my profession. These days, I'm mostly a learner: starting to explore AI, picking up new tools, and following my curiosity wherever it leads.
+I'm a civil engineer from Bangladesh officially, that's my profession. These days, I'm mostly a learner: starting to explore AI, picking up new tools, and following my curiosity wherever it leads.
 
 ## What I'm learning
 
@@ -14,7 +14,7 @@ My engineering work is in rural roads: feasibility studies and economic appraisa
 
 ## What you'll find here
 
-Learning notes, small experiments, and research projects as they take shape. Early days — but every expert was a beginner once.
+Learning notes, small experiments, and research projects as they take shape. Early days but every expert was a beginner once.
 
 ---
 
